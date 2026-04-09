@@ -1,0 +1,9 @@
+[Plymouth Theme]
+Name=theme-debian
+Description=display debian  style startup
+Comment=created By Rafael Cerdena Santos
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/theme-debian
+ScriptFile=/usr/share/plymouth/themes/theme-debian/theme-debian.script
